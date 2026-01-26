@@ -14,6 +14,7 @@ ARoomBase::ARoomBase()
 	DefaultSceneRoot = CreateDefaultSubobject<USceneComponent>(TEXT("DefaultSceneRoot"));
 	GeometryFolder = CreateDefaultSubobject<USceneComponent>(TEXT("GeometryFolder"));
 	OverlapFolder = CreateDefaultSubobject<USceneComponent>(TEXT("OverlapFolder"));
+	ExitPointsFolder = CreateDefaultSubobject<USceneComponent>(TEXT("ExitPointsFolder"));
 
 	Cube1 = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Cube1"));
 	Cube2 = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("Cube2"));
@@ -33,6 +34,7 @@ ARoomBase::ARoomBase()
 	DefaultSceneRoot->SetupAttachment(RootComponent);
 	GeometryFolder->SetupAttachment(DefaultSceneRoot);
 	OverlapFolder->SetupAttachment(DefaultSceneRoot);
+	ExitPointsFolder->SetupAttachment(DefaultSceneRoot);
 
 	Cube1->SetupAttachment(GeometryFolder);
 	Cube2->SetupAttachment(GeometryFolder);
